@@ -27,6 +27,7 @@ export const metadata: Metadata = {
     siteName: "Центр «Архетип»",
     locale: "ru_RU",
     type: "website",
+    images: [{ url: "/og-image.jpg", width: 1200, height: 630 }],
   },
 };
 
