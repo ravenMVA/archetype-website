@@ -1,3 +1,4 @@
+import React from "react";
 import type { Metadata } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
 import "./globals.css";
@@ -8,7 +9,7 @@ const inter = Inter({
 });
 
 const playfair = Playfair_Display({
-  subsets: ["latin", "cyrillic"],
+  subsets: ["latin"],
   variable: "--font-playfair",
 });
 
