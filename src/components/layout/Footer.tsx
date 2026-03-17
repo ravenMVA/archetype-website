@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { socials, contact } from "@/lib/data";
+import { socials } from "@/lib/data";
 
 const footerLinks = {
   Услуги: [
