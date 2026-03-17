@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  /* Palette */
+  --color-cream: #FDFAF6;
+  --color-warm-white: #F5F0E8;
+  --color-beige: #E8DDD0;
+  --color-terracotta: #C4714A;
+  --color-terracotta-dark: #A85A35;
+  --color-brown: #2D1B0E;
+  --color-brown-mid: #6B4423;
+  --color-brown-light: #9C6B4A;
+
+  /* Fonts */
+  --font-serif: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+
+  /* Radii */
+  --radius-card: 1.5rem;
+  --radius-btn: 0.75rem;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-brown);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
